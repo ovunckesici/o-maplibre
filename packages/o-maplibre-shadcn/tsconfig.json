@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@/registry/new-york/ui/*": ["./src/components/ui/*"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src", "registry", "tests", "vite.config.ts"]
+}

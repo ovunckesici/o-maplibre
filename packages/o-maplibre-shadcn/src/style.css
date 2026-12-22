@@ -1,0 +1,17 @@
+/* Generate the registry utilities for npm users without adding Tailwind preflight. */
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+
+@source './components';
+@source '../registry/new-york';
+
+@theme inline {
+  --color-background: var(--background, #fff);
+  --color-foreground: var(--foreground, #27272a);
+  --color-primary: var(--primary, #18181b);
+  --color-primary-foreground: var(--primary-foreground, #fafafa);
+  --color-accent: var(--accent, #f4f4f5);
+  --color-accent-foreground: var(--accent-foreground, #18181b);
+  --color-border: var(--border, #e4e4e7);
+  --color-ring: var(--ring, #0369a1);
+}

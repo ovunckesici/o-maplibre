@@ -1,0 +1,5 @@
+pnpm-lock.yaml
+packages/o-maplibre-shadcn/public/r/
+**/dist/
+.idea/
+.cache/

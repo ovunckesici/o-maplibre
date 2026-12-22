@@ -1,0 +1,10 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@/registry/new-york/ui/*": ["../packages/o-maplibre-shadcn/src/components/ui/*"],
+      "@/lib/utils": ["../packages/o-maplibre-shadcn/src/lib/utils.ts"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}

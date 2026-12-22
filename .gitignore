@@ -1,0 +1,62 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Nuxt
+.nuxt
+.output
+.data
+.nitro
+.cache
+
+# Test coverage
+coverage
+
+.env
+# Local secrets of `wrangler dev`
+.dev.vars
+.dev.vars.*
+
+# Temporary files
+tmp/
+.sisyphus
+
+# Local notes
+TODO.local.md
+
+.design-explorations
+
+# Cloudflare Pages / Workers local state (D1, KV, etc.)
+.wrangler
+.opencode
+
+# Git worktrees for parallel branch work
+.worktrees
+docs/*.pdf
+.omo
+.cortexkit
+
+# Visual-regression screenshots (scripts/visual)
+.visual/

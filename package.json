@@ -1,0 +1,49 @@
+{
+  "name": "o-maplibre-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "Övünç Kesici",
+    "email": "ovunckesici@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ovunckesici/o-maplibre.git"
+  },
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "scripts": {
+    "dev": "pnpm --filter playground dev",
+    "build": "pnpm -r build",
+    "registry:build": "pnpm --filter o-maplibre-shadcn registry:build",
+    "build:registry": "pnpm registry:build",
+    "build:packages": "pnpm --filter \"./packages/*\" run build",
+    "preview": "pnpm --filter playground preview",
+    "test": "vp test run",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "check": "prettier --check . && pnpm lint && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@vue/eslint-config-typescript": "catalog:",
+    "@vue/tsconfig": "catalog:",
+    "eslint": "catalog:",
+    "eslint-plugin-vue": "catalog:",
+    "prettier": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "vue": "catalog:",
+    "vue-tsc": "catalog:"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.15.1",
+      "onFail": "download"
+    }
+  }
+}

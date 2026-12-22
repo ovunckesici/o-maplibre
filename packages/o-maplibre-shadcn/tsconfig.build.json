@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.lib.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist",
+    "paths": {
+      "@/registry/new-york/ui/*": ["./src/components/ui/*"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src", "registry"]
+}

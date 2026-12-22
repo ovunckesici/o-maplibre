@@ -1,0 +1,65 @@
+{
+  "$schema": "https://shadcn-vue.com/schema/registry.json",
+  "name": "o-maplibre-shadcn",
+  "homepage": "https://github.com/ovunckesici/o-maplibre",
+  "items": [
+    {
+      "name": "map",
+      "type": "registry:ui",
+      "title": "Map",
+      "description": "Theme-aware MapLibre map with navigation, markers and popups.",
+      "docs": "Set a height on <Map> or its parent, for example <Map class=\"h-96\" />. MapLibre CSS is included.",
+      "dependencies": ["o-maplibre", "maplibre-gl", "@vueuse/core"],
+      "registryDependencies": ["button"],
+      "files": [
+        {
+          "path": "registry/new-york/map/Map.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york/map/MapControls.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york/map/MapMarker.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york/map/MapPopup.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york/map/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "map-geoman",
+      "type": "registry:ui",
+      "title": "Map Geoman",
+      "description": "Custom Geoman toolbar and standalone drawing and editing buttons.",
+      "docs": "Place <MapGeoman> inside <Map> or <OMap>. Nest <MapGeomanToolbar /> or individual <MapGeomanButton> controls inside <MapGeoman>.",
+      "dependencies": ["o-maplibre", "maplibre-gl", "@lucide/vue", "reka-ui"],
+      "registryDependencies": ["button"],
+      "files": [
+        {
+          "path": "registry/new-york/map-geoman/MapGeomanButton.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york/map-geoman/MapGeomanToolbar.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york/map-geoman/tools.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york/map-geoman/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}

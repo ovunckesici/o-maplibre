@@ -1,0 +1,43 @@
+{
+  "name": "o-maplibre",
+  "version": "0.0.0",
+  "description": "Vue components for MapLibre GL JS",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "omap-source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "vp build && vue-tsc -p tsconfig.build.json",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vp test run",
+    "prepack": "pnpm run build"
+  },
+  "dependencies": {
+    "@geoman-io/maplibre-geoman-free": "catalog:"
+  },
+  "peerDependencies": {
+    "maplibre-gl": "catalog:",
+    "vue": "catalog:"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "catalog:",
+    "@vue/test-utils": "catalog:",
+    "jsdom": "catalog:",
+    "maplibre-gl": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "vue": "catalog:",
+    "vue-tsc": "catalog:"
+  }
+}
